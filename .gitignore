@@ -43,3 +43,5 @@ bin/
 
 ### Mac OS ###
 .DS_Store
+
+WEBSOCKET_API_SPEC.md
